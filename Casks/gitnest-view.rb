@@ -1,6 +1,6 @@
 cask "gitnest-view" do
-  version "0.1.29"
-  sha256 "0d163ead44c820c165ee83847a167c50695c960c8059bd20819de4ae3c5102fb"
+  version "0.1.30"
+  sha256 "46ad4036d10a7d1510241df80ef24c52b3f65cdb48205bae69e1e5050b0d3c95"
 
   url "https://github.com/Paksonite/gitnest-view/releases/download/v#{version}/GitNest-View-#{version}.dmg"
   name "GitNest View"
